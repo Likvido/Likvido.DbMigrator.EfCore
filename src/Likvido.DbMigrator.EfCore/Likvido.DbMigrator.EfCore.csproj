@@ -15,8 +15,8 @@
          claims. Microsoft.Data.SqlClient 7 (via EF Core 11) brings in 8.16.0 through
          Microsoft.IdentityModel.Protocols.OpenIdConnect, so pin both above the cutoff, together, to keep
          the Microsoft.IdentityModel packages on one version. -->
-    <PackageReference Include="Microsoft.IdentityModel.Protocols.OpenIdConnect" Version="8.23.0" />
-    <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.23.0" />
+    <PackageReference Include="Microsoft.IdentityModel.Protocols.OpenIdConnect" Version="8.25.0" />
+    <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.25.0" />
   </ItemGroup>
 
   <!-- The expand/contract helpers. They are a separate package because the gate is written in whichever

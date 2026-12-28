@@ -36,7 +36,7 @@
          claims. Microsoft.Data.SqlClient 7 (via EF Core 11) brings in 8.16.0 through
          Microsoft.IdentityModel.Protocols.OpenIdConnect, so pin both above the cutoff, together, to keep
          the Microsoft.IdentityModel packages on one version. -->
-    <PackageReference Include="Microsoft.IdentityModel.Protocols.OpenIdConnect" Version="8.25.0" />
-    <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.25.0" />
+    <PackageReference Include="Microsoft.IdentityModel.Protocols.OpenIdConnect" Version="8.26.0" />
+    <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.26.0" />
   </ItemGroup>
 </Project>
